@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70586579c6d6ed64ea09d773cea5d6b0, type: 3}
+  m_Name: MEGABuger
+  m_EditorClassIdentifier: 
+  kitchenObjectSOList:
+  - {fileID: 11400000, guid: 158fc71e6a53ba243844172245f0f09c, type: 2}
+  - {fileID: 11400000, guid: 3c2fc31db5853c047b87660a299306d3, type: 2}
+  - {fileID: 11400000, guid: aa5ee7ab1e7006a499cff1ca8566b17f, type: 2}
+  - {fileID: 11400000, guid: cd07d23862a296c45a57f9972f74cb45, type: 2}
+  - {fileID: 11400000, guid: a1bc68c39eca6364582adedafa52e315, type: 2}
+  recipeName: MEGABurger
